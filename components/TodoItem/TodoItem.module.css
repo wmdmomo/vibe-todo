@@ -1,0 +1,141 @@
+.item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  padding: 0.875rem 1rem;
+  background: #1e1e2e;
+  border-radius: 8px;
+  border: 1px solid #313244;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.item:hover {
+  border-color: #45475a;
+  background: #242436;
+}
+
+.itemDragging {
+  opacity: 0.5;
+  border-color: #89b4fa;
+}
+
+.itemDropTargetBefore {
+  border-top: 2px solid #89b4fa;
+  margin-top: 2px;
+}
+
+.dragHandle {
+  flex-shrink: 0;
+  padding: 0.25rem;
+  margin: -0.25rem 0;
+  cursor: grab;
+  color: #6c7086;
+  border-radius: 4px;
+  transition: color 0.2s, background 0.2s;
+}
+
+.dragHandle:hover {
+  color: #a6adc8;
+  background: #313244;
+}
+
+.dragHandle:active {
+  cursor: grabbing;
+}
+
+.dragIcon {
+  display: block;
+  width: 1rem;
+  height: 1.25rem;
+}
+
+.checkbox {
+  flex-shrink: 0;
+  width: 1.25rem;
+  height: 1.25rem;
+  margin-top: 0.125rem;
+  accent-color: #89b4fa;
+  cursor: pointer;
+}
+
+.content {
+  flex: 1;
+  min-width: 0;
+}
+
+.title {
+  font-size: 0.9375rem;
+  line-height: 1.4;
+  color: #cdd6f4;
+  margin: 0;
+  word-break: break-word;
+}
+
+.titleCompleted {
+  text-decoration: line-through;
+  color: #6c7086;
+}
+
+.meta {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.priority {
+  font-size: 0.6875rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 0.2rem 0.5rem;
+  border-radius: 4px;
+}
+
+.priorityLow {
+  background: #313244;
+  color: #a6e3a1;
+}
+
+.priorityMedium {
+  background: #313244;
+  color: #f9e2af;
+}
+
+.priorityHigh {
+  background: #45475a;
+  color: #f38ba8;
+}
+
+.time {
+  font-size: 0.75rem;
+  color: #6c7086;
+}
+
+.deleteBtn {
+  flex-shrink: 0;
+  padding: 0.375rem;
+  background: transparent;
+  border: none;
+  border-radius: 6px;
+  color: #6c7086;
+  cursor: pointer;
+  transition: color 0.2s, background 0.2s;
+}
+
+.deleteBtn:hover {
+  color: #f38ba8;
+  background: rgba(243, 139, 168, 0.12);
+}
+
+.deleteBtn:focus-visible {
+  outline: 2px solid #89b4fa;
+  outline-offset: 2px;
+}
+
+.deleteIcon {
+  display: block;
+  width: 1.125rem;
+  height: 1.125rem;
+}
