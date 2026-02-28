@@ -93,8 +93,9 @@ function getGroupsByDate(todos: Todo[]): { dateKey: string; label: string; items
 
 function moveTodo(todos: Todo[], fromIndex: number, toIndex: number): Todo[] {
   if (fromIndex === toIndex) return todos;
-  const copy = todos.filter((_, i) => i !== fromIndex);
   const item = todos[fromIndex];
+  if (item == null) return todos;
+  const copy = todos.filter((_, i) => i !== fromIndex);
   const insertAt = fromIndex < toIndex ? toIndex - 1 : toIndex;
   copy.splice(insertAt, 0, item);
   return copy;
